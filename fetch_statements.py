@@ -81,7 +81,7 @@ paths = load_paths()
 #print(problems[0])
 # text = lookup_problem(paths, 1)
 # print(text[:300])
-with open(neetcode_file) as f:
-    problems = json.load(f)
-paths = load_paths()
-save_all_problems(problems, paths)
+# with open(neetcode_file) as f:
+#     problems = json.load(f)
+# paths = load_paths()
+# save_all_problems(problems, paths)
