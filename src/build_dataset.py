@@ -101,7 +101,7 @@ def save_csv(rows, path):
             writer.writerow(csv_row)
 
 
-site_file = "raw/site.json"
+site_file = "raw/neetcode.json"
 md_dir = "raw/md"
 out_dir = "data"
 os.makedirs(out_dir, exist_ok=True)
