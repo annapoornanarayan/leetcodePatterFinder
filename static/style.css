@@ -1,0 +1,377 @@
+
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&display=swap');
+
+:root {
+    --bg: #0b0e14;
+    --surface: #151a24;
+    --surface-hover: #1c2330;
+    --border: #2a3242;
+    --text: #f0f3fa;
+    --muted: #929bad;
+    --accent: #8b7cf6;
+    --accent-light: #b3a9ff;
+}
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    background: var(--bg);
+    color: var(--text);
+    font-family: 'DM Sans', sans-serif;
+    line-height: 1.6;
+}
+
+.navbar {
+    border-bottom: 1px solid var(--border);
+    background: #10141c;
+}
+
+.nav-content {
+    max-width: 1080px;
+    margin: auto;
+    padding: 20px 30px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo {
+    font-size: 18px;
+    font-weight: 700;
+    letter-spacing: -0.4px;
+}
+
+.logo-icon {
+    color: var(--accent);
+    margin-right: 10px;
+}
+
+.accent {
+    color: var(--accent-light);
+}
+
+.nav-label {
+    color: var(--muted);
+    font-size: 13px;
+}
+
+.container {
+    max-width: 900px;
+    margin: auto;
+    padding: 0 25px;
+}
+
+.hero {
+    text-align: center;
+    padding: 75px 0 50px;
+}
+
+.eyebrow {
+    color: var(--accent-light);
+    font-size: 11px;
+    font-weight: 600;
+    letter-spacing: 1.5px;
+    margin-bottom: 20px;
+}
+
+.hero h1 {
+    font-size: clamp(32px, 5vw, 46px);
+    font-weight: 700;
+    line-height: 1.25;
+    letter-spacing: -1.5px;
+    margin: 0 0 20px;
+}
+
+.subtitle {
+    color: var(--muted);
+    font-size: 15px;
+    max-width: 560px;
+    margin: 0 auto;
+    line-height: 1.7;
+}
+
+
+.search-panel {
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: 16px;
+    padding: 30px;
+}
+
+.section-heading {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+    margin-bottom: 25px;
+}
+
+.section-number {
+    background: #27223f;
+    color: var(--accent-light);
+    font-size: 12px;
+    font-weight: 700;
+    padding: 6px 10px;
+    border-radius: 6px;
+}
+
+.section-heading h2 {
+    margin: 0;
+    font-size: 20px;
+}
+
+label {
+    display: block;
+    font-size: 13px;
+    color: var(--muted);
+    margin-bottom: 10px;
+}
+
+textarea {
+    width: 100%;
+    background: #0f131c;
+    border: 1px solid var(--border);
+    border-radius: 10px;
+    padding: 18px;
+    color: var(--text);
+    font-family: inherit;
+    font-size: 14px;
+    resize: vertical;
+    outline: none;
+    transition: border-color 0.2s;
+}
+
+textarea:focus {
+    border-color: var(--accent);
+}
+
+textarea::placeholder {
+    color: #687386;
+}
+
+.search-footer {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 15px;
+    margin-top: 20px;
+}
+
+.search-hint {
+    color: var(--muted);
+    font-size: 12px;
+}
+
+button {
+    background: var(--accent);
+    color: white;
+    border: none;
+    padding: 13px 22px;
+    border-radius: 9px;
+    font-family: inherit;
+    font-size: 14px;
+    font-weight: 700;
+    cursor: pointer;
+    transition: background 0.2s, transform 0.2s;
+}
+
+button:hover {
+    background: #7565e6;
+    transform: translateY(-1px);
+}
+
+button:disabled {
+    opacity: 0.6;
+    cursor: wait;
+}
+
+button span {
+    margin-left: 10px;
+}
+
+#errorMessage {
+    color: #f87171;
+    font-size: 13px;
+}
+
+.hidden {
+    display: none;
+}
+
+#resultsSection {
+    margin-top: 65px;
+}
+
+.pattern-panel {
+    background: linear-gradient(115deg, #252044, #172039);
+    border: 1px solid #494078;
+    border-radius: 14px;
+    padding: 30px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 40px;
+}
+
+.small-label {
+    font-size: 11px;
+    letter-spacing: 1.5px;
+    color: #b3a9ff;
+    font-weight: 700;
+}
+
+.pattern-panel h3 {
+    font-size: 28px;
+    margin: 10px 0;
+}
+
+.pattern-panel p {
+    font-size: 13px;
+    color: #b5bad2;
+    margin: 0;
+}
+
+.pattern-symbol {
+    font-size: 65px;
+    color: #8173d5;
+    opacity: 0.6;
+}
+
+.recommendations-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 20px;
+}
+
+.recommendations-header h3 {
+    margin: 0;
+    font-size: 20px;
+}
+
+.recommendations-header p {
+    margin: 5px 0 0;
+    color: var(--muted);
+    font-size: 13px;
+}
+
+select {
+    background: var(--surface);
+    color: var(--text);
+    border: 1px solid var(--border);
+    border-radius: 8px;
+    padding: 10px 14px;
+    font-family: inherit;
+    cursor: pointer;
+}
+
+.problem-card {
+    background: var(--surface);
+    border: 1px solid var(--border);
+    padding: 20px 25px;
+    border-radius: 12px;
+    margin-bottom: 12px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 20px;
+    transition: border-color 0.2s, background 0.2s;
+}
+
+.problem-card:hover {
+    border-color: var(--accent);
+    background: var(--surface-hover);
+}
+
+.problem-info {
+    display: flex;
+    flex-direction: column;
+    gap: 7px;
+}
+
+.problem-card a {
+    color: var(--text);
+    text-decoration: none;
+    font-weight: 700;
+    font-size: 15px;
+}
+
+.problem-card a:hover {
+    color: var(--accent-light);
+}
+
+.problem-pattern {
+    color: var(--muted);
+    font-size: 12px;
+}
+
+.difficulty-badge {
+    font-size: 12px;
+    font-weight: 700;
+    padding: 5px 12px;
+    border-radius: 20px;
+    white-space: nowrap;
+}
+
+.easy {
+    background: #153c32;
+    color: #5ee2a5;
+}
+
+.medium {
+    background: #45351a;
+    color: #f5c36a;
+}
+
+.hard {
+    background: #49252c;
+    color: #ff8995;
+}
+
+.empty-results {
+    color: var(--muted);
+    padding: 25px;
+    text-align: center;
+}
+
+footer {
+    text-align: center;
+    color: #697386;
+    font-size: 12px;
+    padding: 70px 20px 30px;
+}
+
+@media (max-width: 600px) {
+    .hero {
+        padding: 55px 0 40px;
+    }
+
+    .search-panel {
+        padding: 20px;
+    }
+
+    .search-footer {
+        flex-direction: column;
+        align-items: stretch;
+    }
+
+    .search-hint {
+        text-align: center;
+    }
+
+    button {
+        width: 100%;
+    }
+
+    .pattern-symbol {
+        display: none;
+    }
+
+    .recommendations-header {
+        align-items: flex-start;
+        gap: 15px;
+        flex-direction: column;
+    }
+}
