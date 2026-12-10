@@ -54,6 +54,10 @@ python src/evaluate.py
 
 It uses five-fold stratified cross-validation, with each dataset problem used once as a query. A result is relevant when its NeetCode pattern matches the query's pattern. The implemented metrics are macro-averaged nDCG@10 and Precision@10; Recall@K is not implemented. The script writes `eval_output.txt` (ignored by Git). A local run on the checked-in data produced nDCG@10 **0.4476** and Precision@10 **0.4431**. Only Naive Bayes is evaluated, so there is no comparison between retrieval methods.
 
+## Software Usage Tutorial (Media Space)
+
+https://mediaspace.illinois.edu/media/t/1_rmk7t0fw
+
 ## Repository structure
 
 - `app.py` — Flask routes and model initialization.
